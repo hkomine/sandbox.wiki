@@ -1,3 +1,3 @@
 Welcome to the sandbox wiki!
 
-![リンクテキスト](images/kuma.png "タイトル")
+![リンクテキスト](images/kuma.jpg "タイトル")
